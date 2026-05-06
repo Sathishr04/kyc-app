@@ -1,0 +1,18 @@
+.upload-zone {
+  border: 2px dashed #94a3b8;
+  border-radius: 12px;
+  padding: 22px 18px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  background: #f8fafc;
+  margin: 4px 0;
+  user-select: none;
+}
+.upload-zone:hover:not(.disabled) { border-color: #0a2540; background: #eff6ff; }
+.upload-zone.drag { border-color: #0a2540; background: #eff6ff; transform: scale(1.01); }
+.upload-zone.disabled { opacity: 0.45; cursor: default; }
+.upload-icon  { font-size: 28px; margin-bottom: 8px; }
+.upload-title { font-weight: 600; font-size: 14px; color: #1a2535; margin-bottom: 3px; }
+.upload-sub   { font-size: 12px; color: #475569; margin-bottom: 4px; }
+.upload-hint  { font-size: 11px; color: #94a3b8; }
